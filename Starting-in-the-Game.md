@@ -13,3 +13,5 @@ When you log in you will get something like this:</p>
 <img src="https://github.com/Trollhunters501/CreadorCraft-Arcade/raw/main/.github/Screenshot_20230218-195513342.png"/>
 <p>If there was an error when logging in, your name will be null, if you get null, just reload the page and log in again!</p>
 <img src="https://github.com/Trollhunters501/CreadorCraft-Arcade/raw/main/.github/Screenshot_20230218-195856785.png"/>
+<h2>Start to play</h2>
+<p>To start you put the Start Button and then the Single Player button and then you will see a list of Minigames of the Game!<br/>You can choose the one you want! Over time more Minigames will be added 😎</p>
