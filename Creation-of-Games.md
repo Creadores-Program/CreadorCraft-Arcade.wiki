@@ -1,1 +1,0 @@
-You can see the CreadorCraft Maker wiki: [Wiki/Doc](https://creadorcraft-maker.blogspot.com/p/documentacionwiki.html)
